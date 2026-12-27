@@ -22,21 +22,21 @@
 ### 1. 商品 8 字段 JSON 规格卡
 ```json
 {
-  "item_id": "thermos_500",
+  "item_id": "kumo_buds_case",
   "ref_files": [
-    { "path": "assets/items/thermos_front.png", "faces_cropped_verified": true }
+    { "path": "assets/items/earbuds_case_front.png", "faces_cropped_verified": true }
   ],
-  "brand_and_model": { "val": "Northwind 500ml 不锈钢保温杯", "src": "user" },
-  "exact_print":     { "val": "NORTHWIND 500", "src": "visual_check" },
-  "silhouette":      { "val": "直筒圆柱配短收肩与平顶旋盖，高径比约 3.5:1", "src": "visual_check" },
-  "scale_anchor":    { "val": "高约 24cm、直径约 7cm，单手握持高度略超成年人手掌", "src": "visual_check" },
-  "finish_palette":  { "val": "深海哑光蓝喷塑杯身 + 拉丝银色不锈钢旋盖与底环", "src": "visual_check" },
-  "mechanism":       { "val": "平顶金属旋盖逆时针拧开取下，带固定折叠提环", "src": "visual_check" },
-  "handling_mode":   { "val": "单手握持杯身中段，另一手逆时针旋开盖子", "src": "inferred" },
-  "unit_count":      { "val": "1 件单品", "src": "visual_check" },
+  "brand_and_model": { "val": "Kumo Air 主动降噪蓝牙耳机充电盒", "src": "user" },
+  "exact_print":     { "val": "KUMO AIR", "src": "visual_check" },
+  "silhouette":      { "val": "圆角鹅卵石翻盖盒，正面居中单颗微型状态指示灯", "src": "visual_check" },
+  "scale_anchor":    { "val": "约 6cm × 4.8cm × 2.4cm，可完整握于成年人掌心", "src": "visual_check" },
+  "finish_palette":  { "val": "雾面陶瓷白外壳 + 香槟金细金属转轴嵌条", "src": "visual_check" },
+  "mechanism":       { "val": "磁吸顶盖单手拇指向上轻推翻开，内嵌左右双耳腔体", "src": "visual_check" },
+  "handling_mode":   { "val": "单手拇指推开顶盖展示耳机，另一手轻捏右耳取出", "src": "inferred" },
+  "unit_count":      { "val": "1 套耳机含充电盒", "src": "visual_check" },
   "invariants": [
-    "非开盖动作期间旋盖全程拧紧",
-    "正面竖排品牌丝印居中清晰不变形"
+    "非开盖动作期间磁吸顶盖严密闭合",
+    "正面灰色细体丝印居中清晰不变形"
   ]
 }
 ```
@@ -186,6 +186,6 @@ determinism: "所有几何、粒子与颜色仅由 frame 整数索引纯函数�
 | 2. 总时长控制 | 通过 / 偏差说明 | 目标 `Ys`，实测 `Xs`（`±Z%`） |
 | 3. 商品 8 维目视比对 | 通过 / 不适用 | 原图与首中尾帧及成片帧核对记录 |
 | 4. 同场连贯与小窗放大 | 通过 / 不适用 | 各场次服化道一致；画中画头肩完整 |
-| 5. 切口、转场与字幕 | 通过 / 偏差说明 | 正常播速视听复核通过；字幕字高 `≥1.8%` |
+| 5. 切口、转场与字幕 | 通过 / 偏差说明 | 正常播速视听复核通过；字幕字高 `≥2%` |
 | 6. 客观未解项与局限 | 已如实披露 | 列出 `unverified_gaps` 或替代策略（如无抠像改置旁侧） |
 ```
