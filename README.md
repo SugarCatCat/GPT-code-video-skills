@@ -10,190 +10,77 @@
 </p>
 
 > **GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 全平台都适用！**  
-> 一站式 **AI 编程做视频、视频逆向拆解与提示词反推、高保真严格视频复刻与纯代码动画导演 Agent Skill** —— 内置**零依赖视频逆向拆解、可视化网页/PDF 报告、特殊时刻慢放与本地复刻组装引擎**、**四层 `VIDEO.md` 拆片包规范**、**高保真严格视频复刻准则与双语提示词工程**、**全量 662 个开源 AI 视频技能与 10 大官方分类手册**、**16 项端到端实测基准**以及**纯代码自主出片导演 SOP**。  
-> 完整兼容 **GPT（Codex / ChatGPT）**、**Claude（Claude Code / Claude Desktop）**、**Gemini（Antigravity / Gemini CLI）**、**Muse**、**豆包工作**、**千问（Qwen）**、**MiniMax**、**Kimi** 以及 Cursor / Windsurf 等国内外主流 AI 模型与编程助手。
+> 一站式 **AI 代码生成视频、参考视频逆向取证与提示词反推、高保真视频复刻与纯代码动画导演 Agent Skill** —— 全套采用原创模块化架构，内置**零依赖本地视频解析与 6 语种交互网页/PDF 报告引擎**、**3 级省 Token 拆片档案规范（`DOSSIER.md`）**、**高保真复刻工程标准与双语提示词蓝图**、**8 赛道开源视频生态离线精选 + GitHub 实时检索工具**，以及**纯代码 1080p60 有声视频自主导演 SOP**。  
+> 完整兼容 **GPT（Codex / ChatGPT）**、**Claude（Claude Code / Claude Desktop）**、**Gemini（Antigravity / Gemini CLI）**、**Muse**、**豆包工作**、**千问（Qwen）**、**MiniMax**、**Kimi** 以及 Cursor / Windsurf 等主流 AI 模型与编程助手。
 
 ---
 
-## 案例展示
+## 核心功能亮点
 
-[《三相》逐镜报告](#三相逐镜拆解报告) · [跳到第二个案例](#武侠对决--muse-video-2)
+本技能包（主技能名：`video-code-studio`）采用**渐进式模块化加载**设计，不冗余占用对话上下文，零第三方 Python 依赖即装即用，核心涵盖 **五大工程模块**：
 
-### 《三相》· 水、火、风
-
-**复刻模型：GPT-6.3 Astra**　｜　[查看案例与源码](https://github.com/zhenbai123/GPT-code-video-skills/tree/case-sanxiang) · [下载完整工程 ZIP](https://github.com/zhenbai123/GPT-code-video-skills/archive/refs/heads/case-sanxiang.zip)
-
-**左侧为原视频，右侧为复刻版**　·　同步片段预览
-
-[![三相原片与复刻版同步对照](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/compare.gif)](https://github.com/zhenbai123/GPT-code-video-skills/tree/case-sanxiang)
-
-从云海对峙到三种元素撞开云层，全片 19.79 秒，共 475 帧。沿用原片人物动作和原声，按帧重绘元素汇合与黑白冲击，拆分三联画面并重新合成光效。
-
-[原视频 MP4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/reference.mp4) · [复刻视频 MP4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/%E4%B8%89%E7%9B%B8.mp4) · [下载逐镜拆解报告（HTML）](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/%E6%8B%86%E8%A7%A3/report.html)
-
----
-
-#### 三相逐镜拆解报告
-
-从总览、故事板、音轨时间轴到全部 11 个镜头，点击图片可放大查看。
-
-![报告总览](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/01.jpg)
-
-![故事板](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/02.jpg)
-
-![音轨时间轴](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/03.jpg)
-
-![镜头 1](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/04.jpg)
-
-![镜头 2](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/05.jpg)
-
-![镜头 3](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/06.jpg)
-
-![镜头 4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/07.jpg)
-
-![镜头 5](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/08.jpg)
-
-![镜头 6](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/09.jpg)
-
-![镜头 7](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/10.jpg)
-
-![镜头 8](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/11.jpg)
-
-![镜头 9](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/12.jpg)
-
-![镜头 10](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/13.jpg)
-
-![镜头 11](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/14.jpg)
+1. **内置零依赖「视频逆向取证、6 语言可视化报告与提示词反推」引擎（`scripts/video_analyzer.py`）**
+   - **全自动信号层取证**：仅凭系统 `python3` + `ffmpeg`/`ffprobe`，即可对任意本地视频完成封装/转码/AIGC 标识检测、智能切镜与 `@f` 精确帧号定位、逐段帧重复率/平坦度/主导 Hex 色板采样、带红色切点标注的音轨波形 `waveform.png`、节拍 BPM 与卡点对齐率估算，以及全片联系表 `contact_sheet.jpg` 与单段首中尾三联帧导出。
+   - **双形态专业产出**：同步生成给 AI 逐级读取的 **3 级拆片档案（`DOSSIER.md` + `analysis/*.md`）** 与给人审阅的 **离线交互网页报告 `viewer.html`**（右上角内置 **简体中文 / 繁體中文 / English / Español / Русский / 日本語** 实时切换栏，并支持 `export-pdf` 一键导出可打印 PDF）。
+   - **完整视觉来源矩阵与多模态融合**：覆盖 4 大谱系 11 细分制作来源（实拍 / 影视剧 / AI 生成 / 数字人 / 3D 渲染 / 2D 动画 / 定格 / 纯代码动效 / 屏幕实录 / 静图运镜 / 静帧）与 7 类后期视觉改造标记；支持 `merge-audit` 将视觉看图结论与信号取证融合并刷新全套报告。
+   - **反推三类即用生产规格**：AI 首帧定妆与动态运镜双语蓝图、可直接交给 **GPT / Claude / Gemini / Muse / 豆包工作 / 千问 / MiniMax / Kimi** 编码还原的纯代码动效规格（精确 `@f` 帧号 + Hex 色板 + 缓动层次），以及基于 `swap_plan.yaml` 的换主体物理动作校验方案。
+   - **高速瞬间慢放拆解 + 本地无损时间线拼装**：内置 `inspect-window`（高密帧网格 + `0.25x` 慢放解析片，专攻魔术、反转、特效与画面穿帮）与 `assemble`（自动本地重建静态/推拉镜头，并将替换成片按原时间线与音轨无损拼回预览）。
+2. **商业级高保真视频复刻工程标准与双语提示词蓝图**
+   - 沉淀 **6 阶段复刻闭环 + 4 项独立状态记录**、**4 条片段制作红线**（口播语速定长与 `±3%/±10%` 总时长控制、底片纯净分离包装层、无真实抠像不做假遮挡、非物理图层运动走代码分层合成）。
+   - 完整规范 **商品「实图优先」与 8 维目视比对（二次失真强制回退实图）**、**虚构人物定妆与同场景造型连贯锁定**、**连续口播原生对口型合并录制与干声隔离**、**计费前一次性总确认单**及 **6 重交付终验门禁（`DELIVERY_QA.md`）**。
+3. **8 赛道开源视频生态离线索引 + GitHub 实时联网检索（`scripts/skill_finder.py`）**
+   - 内置覆盖 **核心渲染引擎、动效矢量、商业演示、科普可视化、智能剪辑字幕、短视频竖屏、2D/3D 动画与开源生成、语音口型与 MV** 8 大赛道的精选开源工具索引（`data/ecosystem_index.json`）。
+   - 支持 `--live` 参数直接检索 GitHub 公开仓库获取最新高星 AI 视频技能与框架，并附带 **5 项本地安全审查清单**（`--audit-checklist`），防范未经审查的远程脚本与许可证冲突风险。
+4. **零付费 API 纯代码自主导演成片 SOP（6 步确定性闭环）**
+   - 从交付规格体检、帧精确分镜排期、无状态确定性渲染（HTML5 Canvas 2D / Remotion / HyperFrames / Manim / Three.js）、**强制关键帧视觉自检**、Python/NumPy 程序化 48kHz 立体声配乐音效对轨，到多核并行封装与 `ffprobe` 终验的全链路指南。
+5. **全栈 6 语种自由切换体验**
+   - 仓库文档（`README.md` + `i18n/`）、两大 Python CLI 工具（`--lang`）、本地记忆配置（`config set lang`）与交互网页报告（`viewer.html`）全面支持 **简体中文、繁體中文、English、Español、Русский、日本語** 自由切换。
 
 ---
 
-### 武侠对决 · Muse video 2
+## 核心手册与模块总览
 
-上方为原版，下方为 Muse video 2。两段画面同步展示拔刀、空中交锋与水面追击。完整视频长 18.02 秒，分辨率 1080 × 1080。
-
-[![武侠对决上下对比](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-muse-video-2/duel.gif)](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-muse-video-2/duel.MOV)
-
-[下载完整对比视频（MOV）](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-muse-video-2/duel.MOV)
-
----
-
-## 核心功能介绍
-
-本技能包（主技能名：`video-code-studio`）采用 **渐进式披露（Progressive Disclosure）** 架构，将视频逆向引擎、高保真复刻护栏、海量行业知识与本地可执行脚本清晰分层，既不浪费上下文 Token，又能在任意 AI 编程助手中零依赖即装即用，核心提供 **六大能力**：
-
-1. **内置零依赖「视频逆向拆解、可视化报告与反推视频提示词」引擎（`scripts/reverse_video_probe.py`）**
-   - **一站式逐镜深度解剖**：输入任意本地参考视频（MP4 / MOV 等），仅需系统 `python3` + `ffmpeg`/`ffprobe`，自动完成**容器/转码/AIGC 取证 → 智能切镜与 `@帧号` 定位 → 逐镜重复帧率/平坦度/主导 Hex 色板取证 → 生成带切镜红线的音轨波形 `audio.png`、估算 BPM 与卡点率 → 全片故事板 `storyboard.jpg` 与逐镜首中尾三联图/首尾高清帧**。
-   - **双形态专业产出**：同步生成给 AI 逐层省 Token 读取的**四层开放 `VIDEO.md` 拆片包**（`VIDEO.md` + `video/{timeline,rhythm,sound,cast,packaging,remake,shots}`）以及给人看的**一体化离线可视化网页报告 `report.html`**（支持一键导出 `report.pdf`）。
-   - **完整 11 类画面判定与多模态融合复核**：内置 11 类底层画面分类法（实拍 / 影视片段 / AI 视频 / 数字人 / 3D / 2D 动画 / 定格 / 代码渲染 / 录屏 / 静图推拉 / 静帧）、7 类实拍 AI 二次加工检测、12 组易混画面对照、10 类转场及声音来源判别；支持 `apply-review` 将 Agent 看图判断与硬证据自动融合并刷新全套报告。
-   - **直接反推三类高可用视频提示词**：
-     - **AI 文生图 / 图生视频 Prompt**（`image_prompt` + 中英双语 `video_prompt`，带角色/场景 `cast` 锁定、多镜头合并生成单元、首帧精简运动描写与包装层隔离）；
-     - **纯代码动画复刻规格**（精确到原片 `@帧号` 的节奏表、自动提取的主色板 Hex、每 0.5s 画面变化曲线与缓动规格，可直接交由 GPT / Claude / Gemini / Muse / 豆包工作 / 千问 / MiniMax / Kimi 写 Canvas / Remotion / HyperFrames 代码还原）；
-     - **换主体二创改编模板**（`intent.yaml` + `adapt` 物理动作合理性校验，换产品/换主角不穿帮）。
-   - **特殊时刻抓帧慢放 + 本地时间线复刻组装 + 长期偏好记忆**：内置 `moments` 子命令（魔术/反转/高光/穿帮一键出逐帧大格图解 + `0.25x` 慢放揭秘短片）、`remake` 子命令（自动本地重建静图推拉镜头并按 `remake/mine.json` 拼回原时间线与音轨）以及 `memory` 长期偏好与纠错记忆。
-2. **高保真严格视频复刻准则与双语提示词工程**
-   - 完整沉淀 **8 步复刻闭环 + 四件套契约（源不变量 / 目标计划 / 音频溯源 / 绑定成片的审查）** 与 **四条黄金片段红线**（口播定长与 `±3%/±10%` 总时长门禁、干净全画幅底片、严禁伪抠像、图层运动必用代码分层合成）。
-   - 内置 **商品「实图优先」与 10 项事实表规范**（纯矩形裁切去人脸、标签/定妆照必用实图动效、参考图配额硬优先级、逐片段与成片 8 维目视比对及二次失败回退机制）。
-   - 内置 **人物身份隔离、同场拍摄（One Sitting）、真人肌理（`natural-human`）与原生对口型（One Take Per Run）** 全套中英双语可直接复用提示词模块，以及三层动效、阻尼缓动、14 类声画卡点 Cue 与六重交付终验清单。
-3. **全量 662 个开源视频技能按类路由与选型**
-   - 覆盖 10 大官方视频赛道，每条技能均包含中文简介、英文原简介、GitHub 直链、星数、语言、开源协议、安全评级与端到端实测标签。
-4. **零依赖纯代码自主导演成片 SOP（6 步闭环）**
-   - 无需任何付费视频生成 API，内置从参数契约、Canvas / Remotion / Manim / Three.js 选型、分镜编排、**关键帧视觉自检**、NumPy 程序化立体声配乐/音效对轨，到 `ffmpeg` 并行封装与 `ffprobe` 终验的完整成片流程。
-5. **双内置零依赖 Python 3 CLI 工具**
-   - `scripts/query_skills.py`：毫秒级按分类、中英文多关键词、星数、语言、实测标签与安全等级检索全部 662 个技能；
-   - `scripts/reverse_video_probe.py`：内置 7 大子命令（`decompose` / `summary` / `apply-review` / `moments` / `remake` / `pdf` / `memory`），零 pip 依赖完成从拆片到复刻组装全链路。
-6. **安全评级护栏（`SAFE` vs `CAUTION`）**
-   - 全库 662 个技能中：`SAFE` 共 **640** 个，`CAUTION` 共 **22** 个。主指令强制优先推荐 `SAFE`，遇到 `CAUTION` 明确告警且未经人工确认禁止自动执行脚本。
+| 编号 | 模块 | 说明 | 文件入口 |
+|---:|---|---|---|
+| 01 | 🔍 视频逆向取证工作流 | 6 大分析维度、7 条内置命令、3 级阅读流与高速瞬间慢放 | [01-video-forensics-pipeline.md](./guides/01-video-forensics-pipeline.md) |
+| 02 | 🧠 画面来源与音画核查 | 4 谱系 11 细分来源矩阵、7 类后期改造、易混鉴别与转场音频分析 | [02-visual-source-and-audio-guide.md](./guides/02-visual-source-and-audio-guide.md) |
+| 03 | 📋 拆片档案与提示词反推 | 3 级 `DOSSIER.md` 规范、AI/代码反推写法、`swap_plan.yaml` 与 `assemble` | [03-dossier-and-prompt-reverse-guide.md](./guides/03-dossier-and-prompt-reverse-guide.md) |
+| 04 | 🛡️ 高保真复刻工程标准 | 6 阶段闭环、4 红线、商品实图优先、人物同场、原生对口型与 6 重门禁 | [04-production-fidelity-standards.md](./guides/04-production-fidelity-standards.md) |
+| 05 | 🎯 双语提示词生产蓝图 | 提交前静态防错、商品/人物/同场/同步口播/纯代码结构化蓝图与确认单 | [05-bilingual-prompt-blueprints.md](./guides/05-bilingual-prompt-blueprints.md) |
+| 06 | 🎬 纯代码导演 6 步 SOP | 技术栈选型矩阵、确定性渲染、视觉自检、程序化立体声与 `ffprobe` 终验 | [06-code-video-director-sop.md](./guides/06-code-video-director-sop.md) |
+| 07 | 🌐 开源视频生态与安全 | 8 大赛道选型、离线索引 + GitHub 实时联网检索与 5 项本地安全红线 | [07-open-source-video-ecosystem.md](./guides/07-open-source-video-ecosystem.md) |
 
 ---
 
-## 10 大视频技能分类与专项内置手册
-
-### 分类与专项手册总览表
-
-| 序号 | 分类 / 模块 | 名称 | 数量 / 内容 | 核心适用场景 | 完整手册 |
-|---:|---|---|---:|---|---|
-| 0 | `benchmark` | 🧪 端到端实测基准 | 16 项实测 + 4 标杆 | 16 个头部 Skill 同题耗时、有声/无声与视觉观感实测对比 | [00-benchmarks-and-opus-showcase.md](./references/00-benchmarks-and-opus-showcase.md) |
-| 1 | `general` | 🧱 框架与通用工具包 | 122 个 | 底层纯代码视频渲染引擎、多管线导演框架与通用视频工具包 | [01-general-frameworks.md](./references/01-general-frameworks.md) |
-| 2 | `promo` | 📣 产品宣传与演示 | 123 个 | SaaS/App 发布片、商业广告、功能演示与 Landing Page 动效片 | [02-promo-and-demos.md](./references/02-promo-and-demos.md) |
-| 3 | `explainer` | 🎓 讲解科普 | 116 个 | 科普解说、论文/代码仓库转视频、Vox 风格信息图与旁白课程 | [03-explainers.md](./references/03-explainers.md) |
-| 4 | `editing` | ✂️ 剪辑与后期 | 76 个 | 已有素材自动粗剪、去静音口癖、字幕特效、B-roll 配对与剪映联动 | [04-editing.md](./references/04-editing.md) |
-| 5 | `shorts` | 📱 短视频与口播 | 93 个 | 抖音/小红书/Reels/Shorts 9:16 竖屏爆款、火柴人动画与口播切片 | [05-shorts-and-social.md](./references/05-shorts-and-social.md) |
-| 6 | `avatar` | 🧑‍💼 数字人 | 11 个 | 虚拟主播、AI 数字人口播、口型同步（Lip-Sync）与虚拟形象驱动 | [06-avatars.md](./references/06-avatars.md) |
-| 7 | `story` | 📖 故事与动画 | 44 个 | 2D/3D 动画短片、手绘卡通、AI 漫剧、多镜头连贯短剧与电影感叙事 | [07-stories-and-animation.md](./references/07-stories-and-animation.md) |
-| 8 | `motion` | 🎞 动效与 Logo | 45 个 | Logo 演绎、片头标题、动态排版、Lottie/SVG 微动效与 GIF 工厂 | [08-motion-graphics.md](./references/08-motion-graphics.md) |
-| 9 | `craft` | 📝 剧本与学习 | 10 个 | 编剧脚本创作、爆款视频逐帧拉片拆解、镜头语言逆向复刻 | [09-scripts-and-learning.md](./references/09-scripts-and-learning.md) |
-| 10 | `music` | 🎵 音乐视频 | 22 个 | 代码驱动 MV、节拍卡点同步、歌词动画、黑胶视觉与手绘音乐短片 | [10-music-videos.md](./references/10-music-videos.md) |
-| 11 | `reverse` | 🔍 视频逆向与反推主流程 | 全内置引擎 | 6 大拆解维度、7 子命令全流程、看图融合准则、特殊时刻慢放抓帧 | [11-video-reverse-workflow.md](./references/11-video-reverse-workflow.md) |
-| 12 | `taxonomy` | 🧠 11 类画面与声音/素材核查 | 全内置规范 | 11 类底层画面、7 类 AI 加工、12 组易混对照、10 类转场与声音判别 | [12-visual-taxonomy-and-audio.md](./references/12-visual-taxonomy-and-audio.md) |
-| 13 | `videomd` | 📋 提示词反推与四层拆片包 | 全内置规范 | 四层 `VIDEO.md` + `report.html`、AI/代码反推公式、`intent.yaml` 与本地拼装 | [13-videomd-prompt-and-remake.md](./references/13-videomd-prompt-and-remake.md) |
-| 14 | `replication` | 🛡️ 严格视频复刻核心准则 | 融合 Popost | 8 步闭环、4 黄金红线、商品实图优先、人物同场、原生对口型、动效与终验门禁 | [14-popost-strict-replication-rules.md](./references/14-popost-strict-replication-rules.md) |
-| 15 | `prompts` | 🎯 严格复刻提示词模板库 | 融合 Popost | 中英双语商品块、角色/真人肌理、同场锚点、原生对白时间线、规划与交付报告模板 | [15-popost-remake-prompts-and-templates.md](./references/15-popost-remake-prompts-and-templates.md) |
-
----
-
-### 各模块与分类详细功能说明
-
-- **🔍 视频逆向拆解、可视化报告、提示词反推与高保真严格复刻（`references/11..15` + `scripts/reverse_video_probe.py`）**  
-  从「输入一条参考视频 → 自动像素/帧率/音轨取证、输出四层 `VIDEO.md` 与 `report.html`/`report.pdf`、多模态看图判别 11 类画面、抓魔术/反转/高光逐帧慢放、反推 AI/纯代码视频提示词」一路打通到「本地时间线复刻组装、商品实图优先与目视核验、人物身份与同场造型锁定、原生对口型一条过、四条剪辑合成红线及六重绑定成片终验」。
-- **🧱 1. 框架与通用工具包（`general`，122 个）**  
-  覆盖 HTML 写视频（`heygen-com/hyperframes`）、React 可编程视频官方技能（`remotion-dev/skills`）、56 合一动效技能集（`iart-ai/motion-skills`）、WebGL/Manim/FFmpeg 编排基础设施。
-- **📣 2. 产品宣传与演示（`promo`，123 个）**  
-  专攻软件发布、产品宣传片与录屏包装：一镜到底创意流（`feitangyuan/onetake`）、电影感宣传动效（`Tejashmakwana/motionmaxxing`）、插画风套件（`echris6/motion-video-kit`）及归藏产品宣传技能（`op7418/guizang-product-video-skill`）。
-- **🎓 3. 讲解科普（`explainer`，116 个）**  
-  把文章、Git 仓库历史、论文或技术概念转为带旁白、字幕与进度条的科普片：Git 历史拍电影（`EverMind-AI/Raven/skills/git-story-film`）、Vox 信息图导演（`Alisa0808/vox-director`）与实测最快有声成片（`vincentsch/explainroo`）。
-- **✂️ 4. 剪辑与后期（`editing`，76 个）**  
-  针对已有实拍/录屏素材自动粗剪、去静音口癖、字幕与 B-roll 配对及剪映联动：`FireRedTeam/FireRed-OpenStoryline`、`0xsline/OpenChatCut`、`Agentchengfeng/chengfeng-videocut-skills`、`JimLiu/baocut`。
-- **📱 5. 短视频与口播（`shorts`，93 个）**  
-  面向抖音、小红书、TikTok、YouTube Shorts 的 9:16 竖屏爆款：火柴人导演（`kaomei/stickman-video-director`）、动态排版口播（`artemnovitckii/claude-animation-skills`）、自动化流水线（`adunext/adu-motion-video`）。
-- **🧑‍💼 6. 数字人（`avatar`，11 个）**  
-  虚拟主播、数字人口播与口型同步：`cclank/lanshu-create-ai-presenter-video`、`heygen-com/skills`、`Upload-Post/avatar-mix`。
-- **📖 7. 故事与动画（`story`，44 个）**  
-  剧情短片、2D 番剧/手绘卡通与风格化动画：39 种影片风格提示词与样片库（`lemomo-ai/lemo-opuscar`）、35 种艺术画风代码动画（`alchaincyf/huashu-art-motion`）、p5.js 手绘卡通套件（`JohnHeibel/ClaudeAnimationBase`）。
-- **🎞 8. 动效与 Logo（`motion`，45 个）**  
-  Lottie 矢量动效（`diffusionstudio/lottie`）、涂鸦动效（`alexgreensh/anidoodle`）、像素动效（`nolangz/pixel2motion`）、GIF 批量工厂（`WoYun520/gif-factory`）。
-- **📝 9. 剧本与学习（`craft`，10 个）**  
-  编剧分场（`jtydhr88/screenwriting-skills`）、镜头基准评估（`eternityspring/reelbench-skills`）、爆款逆向拉片（`gnipbao/minimax-h3-video-reverse-skill`）。
-- **🎵 10. 音乐视频（`music`，22 个）**  
-  全代码手绘 MV（`JohnHeibel/PDoomVideo`）、术力口 MV 管线（`EGSECDA/vocaloid-style-mv-pipeline`）、古风说唱对战（`10291124jcjc-dotcom/ancient-rap-battle`）。
-
----
-
-## 目录结构
+## 仓库目录结构
 
 ```text
 .
-├── README.md                                     # 项目说明（简体中文主入口，顶部支持 6 语言一键切换）
-├── i18n/                                         # 多语言文档（繁體中文 / English / Español / Русский / 日本語）
+├── README.md                                  # 项目主文档（简体中文，顶部支持 6 语种切换）
+├── i18n/                                      # 多语种文档（繁體中文 / English / Español / Русский / 日本語）
 │   ├── README.zh-TW.md
 │   ├── README.en.md
 │   ├── README.es.md
 │   ├── README.ru.md
 │   └── README.ja.md
-├── SKILL.md                                      # Agent Skill 主指令文件（三大模式路由与完整 SOP）
-├── LICENSE                                       # MIT 开源许可
-├── NOTICE                                        # 第三方开源数据与方法论归属声明
+├── SKILL.md                                   # 跨平台 Agent Skill 主指令（支持 8 大 AI 平台与 6 语种）
+├── LICENSE                                    # MIT 开源许可
 ├── scripts/
-│   ├── query_skills.py                           # 零依赖 Python 3 技能库本地秒查/筛选工具
-│   └── reverse_video_probe.py                    # 零依赖视频逆向拆解、像素/音频取证、HTML/PDF报告、慢放与本地复刻引擎
-├── resources/
-│   └── skills_catalog.json                       # 全量 662 条双语结构化技能数据库
-└── references/
-    ├── 00-benchmarks-and-opus-showcase.md        # 16项端到端实测对比与标杆案例
-    ├── 01-general-frameworks.md                  # 🧱 框架与通用工具包（122）
-    ├── 02-promo-and-demos.md                     # 📣 产品宣传与演示（123）
-    ├── 03-explainers.md                          # 🎓 讲解科普（116）
-    ├── 04-editing.md                             # ✂️ 剪辑与后期（76）
-    ├── 05-shorts-and-social.md                   # 📱 短视频与口播（93）
-    ├── 06-avatars.md                             # 🧑‍💼 数字人（11）
-    ├── 07-stories-and-animation.md               # 📖 故事与动画（44）
-    ├── 08-motion-graphics.md                     # 🎞 动效与 Logo（45）
-    ├── 09-scripts-and-learning.md                # 📝 剧本与学习（10）
-    ├── 10-music-videos.md                        # 🎵 音乐视频（22）
-    ├── 11-video-reverse-workflow.md              # 🔍 视频逆向拆解与提示词反推主流程（全内置引擎）
-    ├── 12-visual-taxonomy-and-audio.md           # 🧠 11类画面分类法、7类AI加工、转场与声音/素材核查
-    ├── 13-videomd-prompt-and-remake.md           # 📋 四层 VIDEO.md 拆片包、反推模板与本地时间线复刻
-    ├── 14-popost-strict-replication-rules.md     # 🛡️ 严格视频复刻核心准则与工程护栏（融合 Popost）
-    └── 15-popost-remake-prompts-and-templates.md # 🎯 严格复刻双语提示词模板库与确认/交付模板
+│   ├── video_analyzer.py                      # 零依赖视频取证、3 级拆片档案、6 语言交互报告、慢放与拼装主入口
+│   ├── analyzer_forensics.py                  # 媒体封装、音频波形/BPM、切镜与像素信号取证模块
+│   ├── analyzer_render.py                     # 3 级 DOSSIER.md 拆片档案与 6 语种 viewer.html 渲染模块
+│   └── skill_finder.py                        # 零依赖 6 语言开源视频工具检索器（离线索引 + GitHub 实时搜索）
+├── data/
+│   ├── ecosystem_index.json                   # 8 大赛道开源视频引擎、框架与 Agent 工具双语精选索引
+│   └── analyzer_i18n.json                     # 6 语种可视化报告与 CLI 本地化语言包
+└── guides/
+    ├── 01-video-forensics-pipeline.md         # 视频逆向取证工作流
+    ├── 02-visual-source-and-audio-guide.md    # 画面来源分类与音画核查
+    ├── 03-dossier-and-prompt-reverse-guide.md # 3 级拆片档案与提示词反推
+    ├── 04-production-fidelity-standards.md    # 高保真视频复刻工程标准
+    ├── 05-bilingual-prompt-blueprints.md      # 中英双语提示词生产蓝图库
+    ├── 06-code-video-director-sop.md          # 纯代码自主导演 6 步 SOP
+    └── 07-open-source-video-ecosystem.md      # 开源视频生态 8 赛道与安全核查
 ```
 
 ---
@@ -202,10 +89,8 @@
 
 ### 1. 安装为本地 AI Agent Skill（GPT / Claude / Gemini / Muse / 豆包工作 / 千问 / MiniMax / Kimi 通用）
 
-本技能包采用标准 `SKILL.md` 规范，**GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 全平台都适用**。将本仓库克隆到对应平台的技能目录（或在豆包工作 / 千问 / MiniMax / Kimi Agent 中导入 `SKILL.md` 与 `references/`）即可生效：
-
 ```bash
-# Gemini / Antigravity / Muse / 通用 .agents 规范
+# Gemini / Antigravity / Muse / 通用 .agents 目录
 git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.agents/skills/video-code-studio
 
 # Claude（Claude Code / Claude Desktop）
@@ -215,36 +100,31 @@ git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.claude/skil
 git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.codex/skills/video-code-studio
 ```
 
-> 豆包工作（电脑版工作模式）、千问（Qwen Code / 百炼 Agent）、MiniMax（MiniMax Agent / Coding Plan）、Kimi（Kimi Code / Kimi Agent）同样支持直接加载本仓库中的 `SKILL.md`、16 份参考手册（`00`–`15`）与零依赖 Python 脚本。
+> 豆包工作（电脑版工作模式）、千问（Qwen Code / 百炼 Agent）、MiniMax（MiniMax Agent / Coding Plan）、Kimi（Kimi Code / Kimi Agent）同样支持直接加载本仓库中的 `SKILL.md`、7 份核心手册（`guides/`）与零依赖 Python 工具脚本。
 
-安装后在对话中直接输入例如：
-- 「帮我拆解这条 `demo.mp4`，逐镜判断是实拍、AI 还是代码渲染，生成 `report.html`，并**反推每个镜头的视频提示词**和纯代码复刻方案」
-- 「把这条视频 `5.0s–7.0s` 的魔术/特效瞬间做逐帧慢放拆解」
-- 「帮我从 662 个技能库里找几个适合做 2D 动漫短片且安全评级为 SAFE 的开源方案」
-- 「使用 `video-code-studio` 纯代码制作一段 30 秒 1080p 60fps 有声科普动画」
+### 2. 命令行直接使用（零 pip 依赖 · 支持 6 语种自由切换）
 
-### 2. 命令行直接使用两大内置脚本（零 pip 依赖）
+支持语言代码：`zh-CN`、`zh-TW`、`en`、`es`、`ru`、`ja`。
 
 ```bash
-# ① 检索全部 662 个开源视频技能（支持 --lang zh-CN|zh-TW|en|es|ru|ja）
-python3 scripts/query_skills.py --stats --lang zh-CN
-python3 scripts/query_skills.py -c story --safe-only -n 15
-python3 scripts/query_skills.py -q "remotion 剪映" --safe-only
-python3 scripts/query_skills.py --tested --format detail
+# ① 视频逆向拆解、6 语言交互可视化报告、慢放拆解与本地时间线拼装
+python3 scripts/video_analyzer.py analyze ref.mp4 -o out/ref --lang zh-CN
+python3 scripts/video_analyzer.py digest out/ref --lang en
+python3 scripts/video_analyzer.py merge-audit out/ref --reviewer agent --lang zh-CN
+python3 scripts/video_analyzer.py inspect-window ref.mp4 -o out/ref --start 5.0 --end 7.0 --step 0.1 --speed 0.25
+python3 scripts/video_analyzer.py assemble out/ref
+python3 scripts/video_analyzer.py export-pdf out/ref
+python3 scripts/video_analyzer.py config set lang zh-CN
 
-# ② 全能视频逆向拆解、可视化报告、特殊时刻慢放与本地复刻组装（report.html 右上角支持 6 语言实时切换）
-python3 scripts/reverse_video_probe.py decompose ref.mp4 -o out/ref --lang zh-CN
-python3 scripts/reverse_video_probe.py summary out/ref --lang en
-python3 scripts/reverse_video_probe.py apply-review out/ref --by agent
-python3 scripts/reverse_video_probe.py moments ref.mp4 -o out/ref --start 5.0 --end 7.0 --every 0.1 --slow 0.25
-python3 scripts/reverse_video_probe.py remake out/ref
-python3 scripts/reverse_video_probe.py pdf out/ref
-python3 scripts/reverse_video_probe.py memory set lang zh-CN   # 可自由切换 zh-CN / zh-TW / en / es / ru / ja
+# ② 检索开源视频工具（离线 8 赛道精选 + GitHub 公开仓库实时联网搜索）
+python3 scripts/skill_finder.py --stats --lang zh-CN
+python3 scripts/skill_finder.py -t engines --lang zh-CN
+python3 scripts/skill_finder.py --live -q "remotion video agent skill" --min-stars 50 --lang en
+python3 scripts/skill_finder.py --audit-checklist --lang zh-CN
 ```
 
 ---
 
-## 开源归属与致谢
+## 开源许可
 
-- **662 技能清单、分类体系与 16 项实测基准**整理自 [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) 及 [Agent Skills Hub (agentskillshub.top)](https://agentskillshub.top/best/claude-video-skills/)（快照日期：`2026-12-11`）。
-- **高保真严格视频复刻核心准则、商品/人物/同场/原生音画护栏与双语提示词组装模式**系统学习、提炼并原创中文化融合自 [PopostAI/popost](https://github.com/PopostAI/popost)（详见仓库根目录 [NOTICE](./NOTICE)）。
+本项目以 [MIT License](./LICENSE) 开源发布。
