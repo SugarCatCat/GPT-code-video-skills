@@ -10,57 +10,40 @@
 </p>
 
 > **Подходит для GPT, Claude, Gemini, Muse, Doubao Work (豆包工作), Qwen, MiniMax и Kimi!**  
-> Универсальный **Agent Skill для программной генерации видео, реверс-инжиниринга видео с извлечением промптов, точного воспроизведения роликов и режиссуры 2D/3D-анимации чистым кодом** — включает **локальный движок анализа видео без сторонних Python-зависимостей, HTML/PDF-отчёты, замедленный разбор моментов и сборку таймлайна**, **4-уровневый стандарт `VIDEO.md`**, **строгие правила репликации**, **662 open-source видео-навыка в 10 категориях**, **16 сквозных бенчмарков** и **SOP создания видео чистым кодом**.
+> Универсальный модульный **Agent Skill для программной генерации видео, локального форензик-анализа с извлечением промптов, стандартов точного воспроизведения и детерминированной 1080p60 анимации чистым кодом** — включает **движок анализа видео без pip-зависимостей с интерактивным HTML/PDF-отчётом на 6 языках**, **3-уровневое досье `DOSSIER.md`**, **двуязычные блюпринты промптов** и **поисковик open-source инструментов по 8 направлениям с живым поиском по GitHub**.
 
 ---
 
 ## Ключевые возможности
 
-Построен по принципу **постепенного раскрытия (Progressive Disclosure)** — экономит токены контекста и открывает нужные справочники по требованию:
-
-1. **Встроенный движок реверс-инжиниринга видео, визуальных отчётов и извлечения промптов (`scripts/reverse_video_probe.py`)**
-   - **Покадровый форензик-анализ**: Требуется только системный `python3` + `ffmpeg`/`ffprobe`. Автоматически определяет метаданные, следы перекодировки и AIGC-метки, находит склейки с точными номерами кадров `@frame`, измеряет долю дубликатов кадров, плоские области и доминирующую Hex-палитру, строит осциллограмму `audio.png` с линиями склеек, оценивает BPM и попадание в бит, формирует раскадровку `storyboard.jpg` и 3-кадровые полосы каждого плана.
-   - **Два формата выдачи**: Компактный **4-уровневый пакет `VIDEO.md`** для ИИ-агентов и автономный интерактивный веб-отчёт **`report.html`** (с **мгновенным переключателем 6 языков** в шапке и экспортом в `report.pdf`).
-   - **Классификация 11 типов видео и мультимодальное слияние**: Охватывает 11 базовых способов производства (натурная съёмка, фрагменты кино, ИИ-видео, аватар, 3D CG, 2D-анимация, stop-motion, кодовый рендер, запись экрана, движение по фото, статичный кадр), 7 типов вторичной ИИ-обработки, 10 типов переходов и аудит звука; команда `apply-review` объединяет визуальную проверку с объективными данными.
-   - **Извлечение 3 типов готовых промптов**: Двуязычные AI Image/Video промпты (с фиксацией персонажей `cast` и отделением оверлеев), точные спецификации кодовой анимации (`@frame` + Hex-палитра для Canvas / Remotion / HyperFrames / Manim / Three.js) и шаблоны замены объекта `intent.yaml` + физическая проверка `adapt`.
-   - **Замедленный разбор особых моментов + Локальная сборка ремейка + Память**: Команды `moments` (плотная сетка кадров + замедленное видео `0.25x`), `remake` (автопересборка статичных/zoompan-планов и вклейка новых клипов из `remake/mine.json` в исходный таймлайн со звуком) и `memory`.
-2. **Строгие стандарты высокоточной репликации видео**
-   - 8-шаговый цикл, 4 золотых правила сегментов, приоритет реальных фото продукта с визуальной сверкой, фиксация личности и одного съёмочного образа (*One Sitting*), нативный липсинк (*One Take Per Run*) и 6-ступенчатая финальная приёмка.
-3. **662 open-source видео-навыка в 10 категориях**
-   - Двуязычные описания, прямые ссылки на GitHub, звёзды, языки, лицензии, оценки безопасности (`SAFE` / `CAUTION`) и метки тестов.
-4. **6-шаговый SOP создания видео чистым кодом (1080p60 без платных API)**
-   - Детерминированный рендеринг (Canvas 2D / Remotion / Manim / Three.js), обязательный визуальный контроль ключевых кадров, процедурный синтез стереозвука и проверка через `ffprobe`.
-5. **Две CLI-утилиты на Python 3 без pip-зависимостей (6 языков)**
-   - `scripts/query_skills.py` и `scripts/reverse_video_probe.py` поддерживают `--lang zh-CN|zh-TW|en|es|ru|ja`.
-6. **Контроль безопасности (`SAFE` и `CAUTION`)**
-   - 640 безопасных (`SAFE`) и 22 требующих осторожности (`CAUTION`) репозитория; автоматический запуск скриптов `CAUTION` без явного подтверждения запрещён.
+1. **Локальный форензик-анализатор видео, 6-язычный отчёт и извлечение промптов (`scripts/video_analyzer.py`)**
+   - Работает только на системном `python3` + `ffmpeg`/`ffprobe`: проверяет контейнер и AIGC-метки, находит склейки с точными кадрами `@f`, измеряет долю дубликатов, плоскость и Hex-палитру, строит осциллограмму `waveform.png` с линиями склеек, оценивает BPM, формирует `contact_sheet.jpg` и 3-кадровые полосы.
+   - Генерирует компактное **3-уровневое досье `DOSSIER.md`** для ИИ-агентов и автономный интерактивный **`viewer.html`** (с **переключателем 6 языков в реальном времени** и экспортом в `viewer.pdf`).
+   - Команды `merge-audit` (слияние визуальной проверки), `inspect-window` (сетка кадров + замедление `0.25x`) и `assemble` (локальная пересборка статичных сцен и вклейка новых клипов на исходный таймлайн со звуком).
+2. **Стандарты высокоточной репликации и двуязычные блюпринты (`guides/04`–`05`)**
+   - 6-этапный цикл производства, 4 правила целостности клипов, приоритет реальных фото продукта с 8-факторной проверкой, вымышленная внешность и единый образ сцены, нативный липсинк и финальная приёмка `DELIVERY_QA.md`.
+3. **Каталог open-source видео-экосистемы + живой поиск GitHub (`scripts/skill_finder.py`)**
+   - Локальный индекс по 8 направлениям (`data/ecosystem_index.json`), флаг `--live` для запросов к публичному API GitHub и 5-пунктовый чек-лист безопасности (`--audit-checklist`).
+4. **6-шаговый SOP создания видео чистым кодом (`guides/06`)**
+   - Выбор стека (`Canvas 2D`, `Remotion`, `HyperFrames`, `Manim`, `Three.js`, `FFmpeg`), чистая функция `renderFrame(frame)`, обязательная проверка ключевых кадров, процедурный стереозвук и контроль `ffprobe`.
 
 ---
 
-## 10 категорий навыков и встроенные справочники
+## Модульные руководства
 
-| № | Модуль / ID | Категория | Объём | Справочник |
-|---:|---|---|---:|---|
-| 0 | `benchmark` | 🧪 Сквозные бенчмарки | 16 тестов + 4 кейса | [00-benchmarks-and-opus-showcase.md](../references/00-benchmarks-and-opus-showcase.md) |
-| 1 | `general` | 🧱 Фреймворки и тулкиты | 122 репо | [01-general-frameworks.md](../references/01-general-frameworks.md) |
-| 2 | `promo` | 📣 Промо и демо продуктов | 123 репо | [02-promo-and-demos.md](../references/02-promo-and-demos.md) |
-| 3 | `explainer` | 🎓 Обучающие и научпоп-видео | 116 репо | [03-explainers.md](../references/03-explainers.md) |
-| 4 | `editing` | ✂️ Монтаж и постпродакшн | 76 репо | [04-editing.md](../references/04-editing.md) |
-| 5 | `shorts` | 📱 Shorts, Reels и соцсети | 93 репо | [05-shorts-and-social.md](../references/05-shorts-and-social.md) |
-| 6 | `avatar` | 🧑‍💼 Цифровые аватары и липсинк | 11 репо | [06-avatars.md](../references/06-avatars.md) |
-| 7 | `story` | 📖 Истории и 2D/3D-анимация | 44 репо | [07-stories-and-animation.md](../references/07-stories-and-animation.md) |
-| 8 | `motion` | 🎞 Моушн-графика и логотипы | 45 репо | [08-motion-graphics.md](../references/08-motion-graphics.md) |
-| 9 | `craft` | 📝 Сценарии и разбор киноязыка | 10 репо | [09-scripts-and-learning.md](../references/09-scripts-and-learning.md) |
-| 10 | `music` | 🎵 Музыкальные клипы (MV) | 22 репо | [10-music-videos.md](../references/10-music-videos.md) |
-| 11 | `reverse` | 🔍 Процесс реверс-инжиниринга видео | Встроенный движок | [11-video-reverse-workflow.md](../references/11-video-reverse-workflow.md) |
-| 12 | `taxonomy` | 🧠 Таксономия 11 типов и аудит аудио | Встроенный стандарт | [12-visual-taxonomy-and-audio.md](../references/12-visual-taxonomy-and-audio.md) |
-| 13 | `videomd` | 📋 Извлечение промптов и `VIDEO.md` | Встроенный стандарт | [13-videomd-prompt-and-remake.md](../references/13-videomd-prompt-and-remake.md) |
-| 14 | `replication` | 🛡️ Строгие правила репликации | На базе Popost | [14-popost-strict-replication-rules.md](../references/14-popost-strict-replication-rules.md) |
-| 15 | `prompts` | 🎯 Шаблоны промптов репликации | На базе Popost | [15-popost-remake-prompts-and-templates.md](../references/15-popost-remake-prompts-and-templates.md) |
+| № | Руководство | Файл |
+|---:|---|---|
+| 01 | 🔍 Конвейер форензик-анализа видео | [01-video-forensics-pipeline.md](../guides/01-video-forensics-pipeline.md) |
+| 02 | 🧠 Матрица источников и аудит звука | [02-visual-source-and-audio-guide.md](../guides/02-visual-source-and-audio-guide.md) |
+| 03 | 📋 3-уровневое досье и промпты | [03-dossier-and-prompt-reverse-guide.md](../guides/03-dossier-and-prompt-reverse-guide.md) |
+| 04 | 🛡️ Стандарты точной репликации | [04-production-fidelity-standards.md](../guides/04-production-fidelity-standards.md) |
+| 05 | 🎯 Двуязычные блюпринты промптов | [05-bilingual-prompt-blueprints.md](../guides/05-bilingual-prompt-blueprints.md) |
+| 06 | 🎬 6-шаговый SOP видео на чистом коде | [06-code-video-director-sop.md](../guides/06-code-video-director-sop.md) |
+| 07 | 🌐 Open-source экосистема и безопасность | [07-open-source-video-ecosystem.md](../guides/07-open-source-video-ecosystem.md) |
 
 ---
 
-## Быстрая установка и запуск
+## Быстрая установка и CLI (`zh-CN` / `zh-TW` / `en` / `es` / `ru` / `ja`)
 
 ```bash
 # Gemini / Antigravity / Muse / Стандартный путь .agents
@@ -73,28 +56,21 @@ git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.claude/skil
 git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.codex/skills/video-code-studio
 ```
 
-> Doubao Work (豆包工作), Qwen, MiniMax и Kimi также поддерживают прямую загрузку `SKILL.md`, всех 16 справочников (`00`–`15`) и Python-скриптов без зависимостей.
-
-### Команды CLI и переключение языка (`zh-CN` / `zh-TW` / `en` / `es` / `ru` / `ja`)
+> Doubao Work (豆包工作), Qwen, MiniMax и Kimi также поддерживают прямую загрузку `SKILL.md`, всех 7 руководств (`guides/`) и Python-скриптов без зависимостей.
 
 ```bash
-# Поиск по 662 навыкам на русском языке
-python3 scripts/query_skills.py --stats --lang ru
-python3 scripts/query_skills.py -c story --safe-only -n 15 --lang ru
+python3 scripts/video_analyzer.py analyze ref.mp4 -o out/ref --lang ru
+python3 scripts/video_analyzer.py digest out/ref --lang ru
+python3 scripts/video_analyzer.py merge-audit out/ref --reviewer agent --lang ru
+python3 scripts/video_analyzer.py inspect-window ref.mp4 -o out/ref --start 5.0 --end 7.0 --step 0.1 --speed 0.25
+python3 scripts/video_analyzer.py assemble out/ref
+python3 scripts/video_analyzer.py export-pdf out/ref
+python3 scripts/video_analyzer.py config set lang ru
 
-# Реверс-инжиниринг видео -> VIDEO.md + интерактивный report.html (с переключением 6 языков)
-python3 scripts/reverse_video_probe.py decompose ref.mp4 -o out/ref --lang ru
-python3 scripts/reverse_video_probe.py summary out/ref --lang ru
-python3 scripts/reverse_video_probe.py apply-review out/ref --by agent --lang ru
-python3 scripts/reverse_video_probe.py moments ref.mp4 -o out/ref --start 5.0 --end 7.0 --every 0.1 --slow 0.25
-python3 scripts/reverse_video_probe.py remake out/ref
-python3 scripts/reverse_video_probe.py pdf out/ref
-python3 scripts/reverse_video_probe.py memory set lang ru
+python3 scripts/skill_finder.py --stats --lang ru
+python3 scripts/skill_finder.py --live -q "remotion video agent skill" --min-stars 50 --lang ru
 ```
 
----
+## Лицензия
 
-## Источники и лицензия
-
-- **Каталог из 662 навыков и 16 бенчмарков** собран на основе [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) и [Agent Skills Hub](https://agentskillshub.top/best/claude-video-skills/).
-- **Правила строгой репликации** систематизированы на основе [PopostAI/popost](https://github.com/PopostAI/popost) (см. [NOTICE](../NOTICE)).
+Распространяется под лицензией [MIT](../LICENSE).
