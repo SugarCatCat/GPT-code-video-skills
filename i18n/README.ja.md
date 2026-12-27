@@ -10,57 +10,40 @@
 </p>
 
 > **GPT・Claude・Gemini・Muse・豆包工作（Doubao Work）・Qwen（千問）・MiniMax・Kimi 全プラットフォーム対応！**  
-> **AI コーディングによる動画制作、動画リバースエンジニアリング＆プロンプト逆算、高精細な厳格リメイク、純コード 2D/3D アニメーション演出**を一体化したオールインワン Agent Skill です。**依存ライブラリ不要のローカル動画解析・HTML/PDF レポート・スローモーション分解・タイムライン再構築エンジン**、**4 階層 `VIDEO.md` 仕様**、**厳格リメイク規則**、**10 カテゴリー全 662 個のオープンソース動画スキル**、**16 件の実測ベンチマーク**、**純コード動画制作 SOP** をすべて内蔵しています。
+> **AI コードによる動画制作、ローカル動画フォレンジック＆プロンプト逆算、高精細リメイク品質基準、純コード 1080p60 アニメーション演出**を統合したモジュラー Agent Skill です。**依存ゼロの動画解析＆6 言語インタラクティブ HTML/PDF ビューア**、**3 階層 `DOSSIER.md` ドシエ仕様**、**日英/中英構造化プロンプトブループリント**、**8 分野オープンソース動画エコシステム検索（GitHub リアルタイム検索対応）**をすべて内蔵しています。
 
 ---
 
 ## 主な機能
 
-**段階的開示（Progressive Disclosure）** 設計により、コンテキストトークンを圧迫せず必要なマニュアルだけをオンデマンドで読み込みます：
-
-1. **依存ゼロの内蔵「動画逆解析・可視化レポート・プロンプト逆算」エンジン（`scripts/reverse_video_probe.py`）**
-   - **カット単位のフォレンジック解析**：システムの `python3` と `ffmpeg`/`ffprobe` のみで動作。メタデータ・再エンコード痕跡・AIGC 識別子の検出、正確なフレーム番号（`@frame`）付きカット検出、重複フレーム率・平坦領域・主要 Hex カラーパレット抽出、カット線入り音声波形 `audio.png`、BPM・ビート同期率推定、絵コンテ `storyboard.jpg` および各カット 3 コマ連絡票を自動生成。
-   - **2 種類のプロ仕様出力**：AI エージェントが低トークンで階層読み込みできる **4 階層 `VIDEO.md` パッケージ**と、ブラウザで即閲覧できるオフライン対応の **インタラクティブ `report.html`**（ヘッダー右上で **6 言語をリアルタイム切替可能**、`pdf` コマンドで印刷用 `report.pdf` を出力）。
-   - **11 分類の映像制作方式判定＆マルチモーダル融合レビュー**：実写・映画/ドラマ素材・AI 動画・デジタルアバター・3D CG・2D アニメ・ストップモーション・コード描画・画面録画・静止画ズームパン・静止画の 11 種類、7 種の AI 二次加工、10 種のトランジション、音源判定を網羅。`apply-review` で視覚レビューと機械測定を統合して全レポートを再生成します。
-   - **3 種類の即戦力プロンプトを逆算**：AI 画像/動画生成用プロンプト（`cast` キャラ固定＋字幕分離）、`@frame` ＆ Hex パレット指定の**純コードアニメーション仕様**（Canvas / Remotion / HyperFrames / Manim / Three.js 向け）、商品・人物差し替え用 `intent.yaml` ＋物理整合チェック `adapt`。
-   - **決定的瞬間のスロー分解＋ローカル再構成＋長期メモリ**：`moments`（マジック・伏線・ハイライトの高密度グリッド＋ `0.25x` スロー動画）、`remake`（静止画ズームパンのローカル再生成と `remake/mine.json` による元タイムライン＆音声への自動結合）、`memory`（言語・モデル設定の永続保存）。
-2. **高精細な厳格動画リメイク基準＆バイリンガルプロンプト設計**
-   - 8 ステップのリメイク閉ループ、4 つの黄金セグメント規約、実物商品画像優先と目視検証、人物アイデンティティ＆同一撮影（One Sitting）固定、ネイティブリップシンク（One Take Per Run）、6 項目の最終検収ゲートを収録。
-3. **10 カテゴリー全 662 個のオープンソース動画スキル検索**
-   - 中英解説、GitHub 直リンク、スター数、使用言語、ライセンス、`SAFE` / `CAUTION` セキュリティ評価、実測ラベルを網羅。
-4. **純コード自律演出 6 ステップ SOP（有料 API 不要）**
-   - 仕様確定から Canvas 2D / Remotion / Manim / Three.js 実装、必須キーフレーム目視検収、NumPy ステレオ音源合成、`ffprobe` 最終検証まで一貫対応。
-5. **依存ゼロの Python 3 CLI ツール 2 本（6 言語切替対応）**
-   - `scripts/query_skills.py` と `scripts/reverse_video_probe.py` は `--lang zh-CN|zh-TW|en|es|ru|ja` に完全対応。
-6. **セキュリティガードレール（`SAFE` vs `CAUTION`）**
-   - 640 件が `SAFE`、22 件が `CAUTION`。原則 `SAFE` を優先提案し、`CAUTION` リポジトリは事前承認なしのスクリプト実行を禁止します。
+1. **依存ゼロの動画フォレンジック解析＆6 言語ビューア（`scripts/video_analyzer.py`）**
+   - システムの `python3` と `ffmpeg`/`ffprobe` のみで動作。コンテナ・再エンコード・AIGC 識別子確認、正確フレーム番号（`@f`）付きカット検出、重複率・平坦度・主要 Hex 配色抽出、カット線入り音声波形 `waveform.png`、BPM 推定、`contact_sheet.jpg` および 3 コマ連絡票を自動生成します。
+   - AI 向けの低トークン **3 階層 `DOSSIER.md`** と、ブラウザ右上で **6 言語をリアルタイム切替できるオフライン `viewer.html`**（`export-pdf` で印刷用 PDF 出力）を同時生成します。
+   - `merge-audit`（視覚監査の統合）、`inspect-window`（高速シーンのグリッド＋ `0.25x` スロー解析動画）、`assemble`（静止画パン/ズームのローカル再生成と元タイムライン・音声への結合）を内蔵しています。
+2. **高精細リメイク工学基準＆バイリンガルプロンプトブループリント（`guides/04`–`05`）**
+   - 6 段階制作ループ、4 つのクリップ整合ルール、実物商品画像優先＋8 項目目視検証、架空キャラクター設計と同一シーン衣装維持、ネイティブリップシンク連続収録、6 項目の最終検収ゲート（`DELIVERY_QA.md`）を体系化。
+3. **8 分野オープンソース動画検索＋GitHub リアルタイム検索（`scripts/skill_finder.py`）**
+   - 厳選ローカル索引（`data/ecosystem_index.json`）に加え、`--live` で GitHub 公開リポジトリを直接検索。外部コード導入前の 5 項目安全確認リスト（`--audit-checklist`）も出力可能です。
+4. **有料 API 不要の純コード 6 ステップ動画制作 SOP（`guides/06`）**
+   - `Canvas 2D` / `Remotion` / `HyperFrames` / `Manim` / `Three.js` / `FFmpeg` の選定表、決定論的描画設計、必須キーフレーム目視検収、NumPy ステレオ音源合成、`ffprobe` 最終検査まで一貫サポート。
 
 ---
 
-## 10 カテゴリー＆内蔵リファレンスマニュアル
+## モジュラーガイド一覧
 
-| # | モジュール / ID | カテゴリー | 件数 / 内容 | マニュアル |
-|---:|---|---|---:|---|
-| 0 | `benchmark` | 🧪 実測ベンチマーク | 16 実測 + 4 作例 | [00-benchmarks-and-opus-showcase.md](../references/00-benchmarks-and-opus-showcase.md) |
-| 1 | `general` | 🧱 フレームワーク＆汎用ツール | 122 件 | [01-general-frameworks.md](../references/01-general-frameworks.md) |
-| 2 | `promo` | 📣 製品プロモ＆デモ | 123 件 | [02-promo-and-demos.md](../references/02-promo-and-demos.md) |
-| 3 | `explainer` | 🎓 解説・教育動画 | 116 件 | [03-explainers.md](../references/03-explainers.md) |
-| 4 | `editing` | ✂️ 編集・ポストプロダクション | 76 件 | [04-editing.md](../references/04-editing.md) |
-| 5 | `shorts` | 📱 ショート動画・SNS | 93 件 | [05-shorts-and-social.md](../references/05-shorts-and-social.md) |
-| 6 | `avatar` | 🧑‍💼 デジタルアバター | 11 件 | [06-avatars.md](../references/06-avatars.md) |
-| 7 | `story` | 📖 ストーリー＆2D/3D アニメ | 44 件 | [07-stories-and-animation.md](../references/07-stories-and-animation.md) |
-| 8 | `motion` | 🎞 モーショングラフィックス＆ロゴ | 45 件 | [08-motion-graphics.md](../references/08-motion-graphics.md) |
-| 9 | `craft` | 📝 脚本＆映像分析 | 10 件 | [09-scripts-and-learning.md](../references/09-scripts-and-learning.md) |
-| 10 | `music` | 🎵 ミュージックビデオ（MV） | 22 件 | [10-music-videos.md](../references/10-music-videos.md) |
-| 11 | `reverse` | 🔍 動画逆解析ワークフロー | 内蔵エンジン | [11-video-reverse-workflow.md](../references/11-video-reverse-workflow.md) |
-| 12 | `taxonomy` | 🧠 11 分類＆音声・素材監査 | 内蔵仕様 | [12-visual-taxonomy-and-audio.md](../references/12-visual-taxonomy-and-audio.md) |
-| 13 | `videomd` | 📋 プロンプト逆算＆4 階層 `VIDEO.md` | 内蔵仕様 | [13-videomd-prompt-and-remake.md](../references/13-videomd-prompt-and-remake.md) |
-| 14 | `replication` | 🛡️ 厳格リメイクコア規則 | Popost 統合 | [14-popost-strict-replication-rules.md](../references/14-popost-strict-replication-rules.md) |
-| 15 | `prompts` | 🎯 厳格リメイク用プロンプト集 | Popost 統合 | [15-popost-remake-prompts-and-templates.md](../references/15-popost-remake-prompts-and-templates.md) |
+| # | ガイド | ファイル |
+|---:|---|---|
+| 01 | 🔍 動画フォレンジック解析フロー | [01-video-forensics-pipeline.md](../guides/01-video-forensics-pipeline.md) |
+| 02 | 🧠 映像制作ソース分類＆音声監査 | [02-visual-source-and-audio-guide.md](../guides/02-visual-source-and-audio-guide.md) |
+| 03 | 📋 3 階層ドシエ＆プロンプト逆算 | [03-dossier-and-prompt-reverse-guide.md](../guides/03-dossier-and-prompt-reverse-guide.md) |
+| 04 | 🛡️ 高精細リメイク品質基準 | [04-production-fidelity-standards.md](../guides/04-production-fidelity-standards.md) |
+| 05 | 🎯 バイリンガルプロンプト設計集 | [05-bilingual-prompt-blueprints.md](../guides/05-bilingual-prompt-blueprints.md) |
+| 06 | 🎬 純コード動画制作 6 ステップ SOP | [06-code-video-director-sop.md](../guides/06-code-video-director-sop.md) |
+| 07 | 🌐 オープンソース動画エコシステム＆安全 | [07-open-source-video-ecosystem.md](../guides/07-open-source-video-ecosystem.md) |
 
 ---
 
-## クイックインストール＆使い方
+## クイックインストール＆CLI（`zh-CN` / `zh-TW` / `en` / `es` / `ru` / `ja`）
 
 ```bash
 # Gemini / Antigravity / Muse / 標準 .agents ディレクトリ
@@ -73,28 +56,21 @@ git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.claude/skil
 git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.codex/skills/video-code-studio
 ```
 
-> 豆包工作（Doubao Work）、Qwen（千問）、MiniMax、Kimi の各エージェントでも、`SKILL.md`、全 16 本のマニュアル（`00`–`15`）、依存ゼロ Python スクリプトを直接読み込んで利用できます。
-
-### CLI コマンドと 6 言語切替（`zh-CN` / `zh-TW` / `en` / `es` / `ru` / `ja`）
+> 豆包工作（Doubao Work）、Qwen（千問）、MiniMax、Kimi の各エージェントでも、`SKILL.md`、7 本のガイド（`guides/`）、依存ゼロ Python スクリプトを直接読み込めます。
 
 ```bash
-# 全 662 個の動画スキルを日本語 UI で検索
-python3 scripts/query_skills.py --stats --lang ja
-python3 scripts/query_skills.py -c story --safe-only -n 15 --lang ja
+python3 scripts/video_analyzer.py analyze ref.mp4 -o out/ref --lang ja
+python3 scripts/video_analyzer.py digest out/ref --lang ja
+python3 scripts/video_analyzer.py merge-audit out/ref --reviewer agent --lang ja
+python3 scripts/video_analyzer.py inspect-window ref.mp4 -o out/ref --start 5.0 --end 7.0 --step 0.1 --speed 0.25
+python3 scripts/video_analyzer.py assemble out/ref
+python3 scripts/video_analyzer.py export-pdf out/ref
+python3 scripts/video_analyzer.py config set lang ja
 
-# 動画リバース解析 -> VIDEO.md ＋ 6 言語リアルタイム切替対応 report.html
-python3 scripts/reverse_video_probe.py decompose ref.mp4 -o out/ref --lang ja
-python3 scripts/reverse_video_probe.py summary out/ref --lang ja
-python3 scripts/reverse_video_probe.py apply-review out/ref --by agent --lang ja
-python3 scripts/reverse_video_probe.py moments ref.mp4 -o out/ref --start 5.0 --end 7.0 --every 0.1 --slow 0.25
-python3 scripts/reverse_video_probe.py remake out/ref
-python3 scripts/reverse_video_probe.py pdf out/ref
-python3 scripts/reverse_video_probe.py memory set lang ja
+python3 scripts/skill_finder.py --stats --lang ja
+python3 scripts/skill_finder.py --live -q "remotion video agent skill" --min-stars 50 --lang ja
 ```
 
----
+## ライセンス
 
-## クレジット＆ライセンス
-
-- **662 スキル一覧と 16 件のベンチマーク**は [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) および [Agent Skills Hub](https://agentskillshub.top/best/claude-video-skills/) を基に整理しています。
-- **厳格リメイク規則とプロンプト設計**は [PopostAI/popost](https://github.com/PopostAI/popost) の知見を統合しています（詳細は [NOTICE](../NOTICE) を参照）。
+[MIT License](../LICENSE) にて公開しています。
