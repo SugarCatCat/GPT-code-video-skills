@@ -15,68 +15,6 @@
 
 ---
 
-## 案例展示
-
-[《三相》逐镜报告](#三相逐镜拆解报告) · [跳到第二个案例](#武侠对决--muse-video-2)
-
-### 《三相》· 水、火、风
-
-**复刻模型：GPT-6.3 Astra**　｜　[查看案例与源码](https://github.com/zhenbai123/GPT-code-video-skills/tree/case-sanxiang) · [下载完整工程 ZIP](https://github.com/zhenbai123/GPT-code-video-skills/archive/refs/heads/case-sanxiang.zip)
-
-**左侧为原视频，右侧为复刻版**　·　同步片段预览
-
-[![三相原片与复刻版同步对照](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/compare.gif)](https://github.com/zhenbai123/GPT-code-video-skills/tree/case-sanxiang)
-
-从云海对峙到三种元素撞开云层，全片 19.79 秒，共 475 帧。沿用原片人物动作和原声，按帧重绘元素汇合与黑白冲击，拆分三联画面并重新合成光效。
-
-[原视频 MP4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/reference.mp4) · [复刻视频 MP4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/%E4%B8%89%E7%9B%B8.mp4) · [下载逐镜拆解报告（HTML）](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/%E6%8B%86%E8%A7%A3/report.html)
-
----
-
-#### 三相逐镜拆解报告
-
-从总览、故事板、音轨时间轴到全部 11 个镜头，点击图片可放大查看。
-
-![报告总览](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/01.jpg)
-
-![故事板](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/02.jpg)
-
-![音轨时间轴](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/03.jpg)
-
-![镜头 1](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/04.jpg)
-
-![镜头 2](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/05.jpg)
-
-![镜头 3](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/06.jpg)
-
-![镜头 4](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/07.jpg)
-
-![镜头 5](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/08.jpg)
-
-![镜头 6](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/09.jpg)
-
-![镜头 7](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/10.jpg)
-
-![镜头 8](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/11.jpg)
-
-![镜头 9](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/12.jpg)
-
-![镜头 10](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/13.jpg)
-
-![镜头 11](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-sanxiang/screens/14.jpg)
-
----
-
-### 武侠对决 · Muse video 2
-
-上方为原版，下方为 Muse video 2。两段画面同步展示拔刀、空中交锋与水面追击。完整视频长 18.02 秒，分辨率 1080 × 1080。
-
-[![武侠对决上下对比](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-muse-video-2/duel.gif)](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-muse-video-2/duel.MOV)
-
-[下载完整对比视频（MOV）](https://raw.githubusercontent.com/zhenbai123/GPT-code-video-skills/case-muse-video-2/duel.MOV)
-
----
-
 ## 核心功能亮点
 
 本技能包（主技能名：`video-code-studio`）采用**渐进式模块化加载**设计，不冗余占用对话上下文，零第三方 Python 依赖即装即用，核心涵盖 **五大工程模块**：
@@ -88,7 +26,7 @@
    - **反推三类即用生产规格**：AI 首帧定妆与动态运镜双语蓝图、可直接交给 **GPT / Claude / Gemini / Muse / 豆包工作 / 千问 / MiniMax / Kimi** 编码还原的纯代码动效规格（精确 `@f` 帧号 + Hex 色板 + 缓动层次），以及基于 `swap_plan.yaml` 的换主体物理动作校验方案。
    - **高速瞬间慢放拆解 + 本地无损时间线拼装**：内置 `inspect-window`（高密帧网格 + `0.25x` 慢放解析片，专攻魔术、反转、特效与画面穿帮）与 `assemble`（自动本地重建静态/推拉镜头，并将替换成片按原时间线与音轨无损拼回预览）。
 2. **商业级高保真视频复刻工程标准与双语提示词蓝图**
-   - 沉淀 **6 阶段复刻闭环 + 4 项独立状态记录**、**4 条片段制作红线**（口播语速定长与 `±3%/±10%` 总时长控制、底片纯净分离包装层、无真实抠像不做假遮挡、非物理图层运动走代码分层合成）。
+   - 沉淀 **6 阶段复刻闭环 + 4 项独立状态记录**、**4 条片段制作红线**（口播语速定长与 `±5%/±8%` 总时长控制、底片纯净分离包装层、无真实抠像不做假遮挡、非物理图层运动走代码分层合成）。
    - 完整规范 **商品「实图优先」与 8 维目视比对（二次失真强制回退实图）**、**虚构人物定妆与同场景造型连贯锁定**、**连续口播原生对口型合并录制与干声隔离**、**计费前一次性总确认单**及 **6 重交付终验门禁（`DELIVERY_QA.md`）**。
 3. **8 赛道开源视频生态离线索引 + GitHub 实时联网检索（`scripts/skill_finder.py`）**
    - 内置覆盖 **核心渲染引擎、动效矢量、商业演示、科普可视化、智能剪辑字幕、短视频竖屏、2D/3D 动画与开源生成、语音口型与 MV** 8 大赛道的精选开源工具索引（`data/ecosystem_index.json`）。
